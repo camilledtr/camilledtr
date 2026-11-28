@@ -20,5 +20,5 @@ I love diving into new things, from web & mobile development, to building automa
 
 Added on `23 Jul 2023`
 
-Last update on `Saturday, November 28` at 0 AM 🌝.
+Last update on `Saturday, November 28` at 22 PM 📺.
 
